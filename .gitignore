@@ -1,0 +1,11 @@
+# Environment variables — keep secrets safe, never commit this!
+.env
+.env.local
+.env.production
+
+# macOS system files
+.DS_Store
+
+# Editor files
+.vscode/
+*.zip
